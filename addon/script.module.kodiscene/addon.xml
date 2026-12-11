@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addon id="script.module.kodiscene" name="Kodi Scene Engine SDK" version="0.2.0" provider-name="Kodi Scene Engine contributors">
+  <requires>
+    <import addon="xbmc.python" version="3.1.1"/>
+    <import addon="game.kodiscene" version="0.2.0"/>
+  </requires>
+  <extension point="xbmc.python.module" library="lib"/>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Build Python apps for Kodi Scene Engine</summary>
+    <description lang="en_GB">Launch a local scene, update named objects and read selection events.</description>
+    <platform>linux</platform>
+    <license>GPL-2.0-or-later</license>
+    <assets><icon>icon.png</icon><fanart>fanart.jpg</fanart></assets>
+  </extension>
+</addon>

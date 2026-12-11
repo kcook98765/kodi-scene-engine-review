@@ -1,0 +1,24 @@
+msgid ""
+msgstr ""
+"Language: en_GB\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgctxt "#32000"
+msgid "No movie is assigned to this frame"
+msgstr ""
+
+msgctxt "#32001"
+msgid "Kodi could not start or continue the scene."
+msgstr ""
+
+msgctxt "#32002"
+msgid "Download scene"
+msgstr ""
+
+msgctxt "#32003"
+msgid "{}[CR]Source: {}[CR]License: {}[CR]Size: {} bytes"
+msgstr ""
+
+msgctxt "#32004"
+msgid "No private scene download source is configured."
+msgstr ""

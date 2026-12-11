@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addon id="script.kodiscene.playground" name="Scene Playground" version="0.2.1" provider-name="Kodi Scene Engine contributors">
+  <requires>
+    <import addon="xbmc.python" version="3.1.1"/>
+    <import addon="script.module.kodiscene" version="0.2.0"/>
+  </requires>
+  <extension point="xbmc.python.script" library="default.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Explore, transform and select procedural 3D objects</summary>
+    <description lang="en_GB">Explore, transform and select procedural 3D objects using Kodi Scene Engine.</description>
+    <platform>linux</platform>
+    <license>GPL-2.0-or-later</license>
+    <assets><icon>icon.png</icon><fanart>fanart.jpg</fanart></assets>
+  </extension>
+</addon>

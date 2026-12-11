@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addon id="game.kodiscene" name="Kodi Scene Engine" version="0.2.0" provider-name="Kodi Scene Engine contributors">
+  <requires>
+    @ADDON_DEPENDS@
+    <import addon="game.controller.default" version="1.0.0"/>
+    <import addon="game.controller.keyboard" version="1.0.0"/>
+  </requires>
+  <extension point="kodi.gameclient" library_linux="@LIBRARY_FILENAME@">
+    <extensions>kse</extensions>
+    <supports_standalone>true</supports_standalone>
+    <supports_vfs>false</supports_vfs>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Render interactive 3D scenes in Kodi</summary>
+    <description lang="en_GB">A native Piers Game add-on for interactive glTF scenes.</description>
+    <platform>@PLATFORM@</platform>
+    <license>GPL-2.0-or-later</license>
+    <assets><icon>icon.png</icon><fanart>fanart.jpg</fanart></assets>
+  </extension>
+</addon>
